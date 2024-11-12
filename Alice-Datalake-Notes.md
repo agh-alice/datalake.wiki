@@ -27,7 +27,7 @@ Since we don't trust this system, make sure the image has been updated in airflo
 kubectl exec -it datalake-worker-0 -- cat dags/repo/src/dags/utils.py | grep "spark.kubernetes.container.image="
 ```
 
-Run your job and check if it's running the correct image (no trust!):
+[Run](http://airflow.149.156.182.201.nip.io/home) your job and check if it's running the correct image (no trust!):
 
 ```
 # See your pods are actually running
