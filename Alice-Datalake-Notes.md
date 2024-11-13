@@ -48,3 +48,12 @@ To see how much space is left for ml-client postgress container execute:
 ```bash=
 ssh almalinux@149.156.182.201 -- ssh -i plgridkeypair.pem almalinux@149.156.10.139 -- docker exec postgres-postgres-1 df
 ```
+
+To exec into posgress container run:
+
+```bash=
+# When you finish press clt+d to close your session.
+ssh -t almalinux@149.156.182.201 -- ssh -ti plgridkeypair.pem almalinux@149.156.10.139 -- docker exec -it postgres-postgres-1 bash
+```
+
+
