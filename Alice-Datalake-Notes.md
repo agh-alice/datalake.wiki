@@ -67,7 +67,7 @@ ssh almalinux@149.156.182.201 -- kubectl -n monalisa-client get pods
 Tail logs of all pods:
 
 ```bash=
-This command matches pod name, you can append a number to the end of the name to get logs of a single pod
+# This command matches pod name, you can append a number to the end of the name to get logs of a single pod
 ssh almalinux@149.156.182.201 -- stern -n monalisa-client mlclient-set
 ```
 
