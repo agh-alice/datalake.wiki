@@ -71,6 +71,17 @@ Tail logs of all pods:
 ssh almalinux@149.156.182.201 -- stern -n monalisa-client mlclient-set
 ```
 
+## Aiflow Diagnostics
 
+Unfortunately, 2-3 services are installed under one umbrella chart in one namespace `datalake`, hence it's hard to easily determine which pods belong to airflow.
+
+To get all pods in the namespace `datalake`
+```bash=
+ssh almalinux@149.156.182.201 -- kubectl -n datalake get pods
+```
+
+Ignore all pods 'site-sonar-dump-*' as they fail by default.
+
+All others should be either `Running` or `Completed`
 
 
