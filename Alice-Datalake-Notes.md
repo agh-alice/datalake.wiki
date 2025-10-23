@@ -4,6 +4,8 @@ We will be using an *operational VM* which has all the tools, tokens and access 
 
 ## Update the code of DAGs
 
+Before you start, make sure you can upload images to github container registry, instructions [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#authenticating-to-the-container-registry)
+
 ```bash=
 # Clone or pull latest changes
 git clone git@github.com:agh-alice/datalake.git
