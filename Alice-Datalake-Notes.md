@@ -26,7 +26,7 @@ Commit and push changes.
 Since we don't trust this system, make sure the image has been updated in airflow:
 
 ```bash
-kubectl exec -it datalake-worker-0 -- cat dags/repo/src/dags/utils.py | grep "spark.kubernetes.container.image="
+kubectl exec -n datalake -it datalake-worker-0 -- cat dags/repo/src/dags/utils.py | grep "spark.kubernetes.container.image="
 ```
 
 [Run](http://airflow.149.156.182.201.nip.io/home) your job and check if it's running the correct image (no trust!):
