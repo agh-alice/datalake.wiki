@@ -33,10 +33,10 @@ kubectl exec -n datalake -it datalake-worker-0 -- cat dags/repo/src/dags/utils.p
 
 ```
 # See your pods are actually running
-kubectl get pods -lspark-app-name=postgres-dump --field-selector=status.phase==Running -w
+kubectl -n datalake get pods -lspark-app-name=postgres-dump --field-selector=status.phase==Running -w
 
 #Get images
-kubectl get pods -lspark-app-name=postgres-dump --field-selector=status.phase==Running -o jsonpath="{.items[*].spec.containers[].image}"
+kubectl -n datalake get pods -lspark-app-name=postgres-dump --field-selector=status.phase==Running -o jsonpath="{.items[*].spec.containers[].image}"
 
 # Monitor logs
 stern -lspark-app-name=postgres-dump --container-state=running
